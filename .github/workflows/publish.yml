@@ -1,0 +1,38 @@
+name: Weekly research + publish
+
+on:
+  schedule:
+    - cron: "0 13 * * 1"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install anthropic markdown
+
+      - name: Research and generate this week's entry
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/generate_entry.py
+
+      - name: Build static site
+        run: python scripts/build_site.py
+
+      - name: Commit and push updated site
+        run: |
+          git config user.name "ecom-signal-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/ site/entries/ docs/
+          git diff --quiet --cached || git commit -m "Autonomous weekly publish: $(date -u +%Y-%m-%d)"
+          git push
