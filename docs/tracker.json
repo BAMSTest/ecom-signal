@@ -1,0 +1,65 @@
+{
+  "weeks": [
+    {
+      "week_of": "2026-07-07",
+      "brands_tracked": [
+        {
+          "brand": "Hims & Hers Health (HIMS)",
+          "notable_shift": "Q1 2026 earnings confirmed marketing efficiency improved 3 points year-over-year to 36% of revenue, while the company discontinued advertising compounded GLP-1 weight-loss products in March 2026 and pivoted ad creative toward branded Wegovy offerings, disrupting its social-acquisition funnel mid-quarter.",
+          "channel_mix_estimate": {
+            "meta": "~55\u201365% (estimated dominant share of digital social budget)",
+            "tiktok": "~10\u201315% (qualitative: confirmed active on TikTok per multiple marketing strategy sources)",
+            "ctv": "null",
+            "google": "~20\u201325% (estimated; SEO + paid search are confirmed secondary pillar)"
+          },
+          "source_note": "Hims & Hers Q1 2026 10-Q (SEC EDGAR, May 2026); Yahoo Finance Q1 2026 earnings call highlights; BusinessModelCanvas/PESTEL marketing strategy analysis citing Meta, TikTok, and Instagram as primary digital paid channels; MediaRadar profile confirming under $100M total tracked ad spend across digital, print, and national TV. Precise channel split not disclosed; estimates derived from qualitative commentary across multiple operator analyses."
+        },
+        {
+          "brand": "AG1 (Athletic Greens)",
+          "notable_shift": "AG1's CMO confirmed a deliberate shift toward 'big screen' media \u2014 linear TV and out-of-home \u2014 as the brand expanded into Costco and Amazon, requiring upper-funnel awareness investment that its prior podcast-and-performance-only mix could not provide; CTV and YouTube are cited as reach channels alongside the dominant podcast-affiliate engine.",
+          "channel_mix_estimate": {
+            "meta": "null (qualitative: secondary; confirmed active but not primary acquisition channel)",
+            "tiktok": "null (qualitative: minimal paid TikTok; product skews older demographic)",
+            "ctv": "null (qualitative: actively expanding into linear TV and CTV per CMO commentary)",
+            "google": "null (qualitative: Google/search confirmed as a strong last-click and branded-query channel)"
+          },
+          "source_note": "AdExchanger interview with AG1 CMO Paulie Dery (November 2025) confirming 'big screen' linear TV and out-of-home shift; Latterly.org AG1 marketing strategy analysis citing CTV/YouTube for reach and podcast/search for conversion; iSpot.tv documenting active TV spot library; Retail Brew/Fortune CEO Kat Cole commentary on retail channel expansion (January 2025). No public channel-level dollar splits are disclosed; all mix estimates are qualitative."
+        },
+        {
+          "brand": "Rhode Skin (e.l.f. Beauty subsidiary)",
+          "notable_shift": "Rhode Skin's sponsored influencer content is 57.4% TikTok by volume \u2014 with 18,800 TikTok posts versus only 3,800 for Glossier \u2014 making it one of the most TikTok-concentrated influencer programs among major DTC beauty brands, with 97% of web traffic branded, indicating negligible paid search investment and near-total reliance on organic TikTok and creator-driven discovery.",
+          "channel_mix_estimate": {
+            "meta": "null (qualitative: secondary amplification; Instagram Reels confirmed active)",
+            "tiktok": "null (qualitative: dominant channel \u2014 57.4% of all sponsored influencer content is TikTok)",
+            "ctv": "null",
+            "google": "null (qualitative: minimal \u2014 97% branded traffic implies almost no non-branded paid search)"
+          },
+          "source_note": "Modash influencer marketing strategy breakdown for Rhode Skin (May 2026), citing 32.7k total sponsored posts with TikTok at 57.4% share; TheHubContent fastest-growing DTC brands analysis confirming 1.6M organic visits, 74K paid, 97% branded traffic; Measure Protocol brand behavioral panel analysis. e.l.f. Beauty Q3 FY2026 8-K (SEC EDGAR, February 2026) confirms rhode brand integration post-acquisition. No paid media dollar splits publicly disclosed."
+        },
+        {
+          "brand": "Glossier",
+          "notable_shift": "Behavioral panel data shows Glossier's audience over-indexes on TikTok Shop (595\u00d7 panel average) and Instagram (1,109\u00d7), but the brand's sponsored influencer TikTok content (3,800 posts) trails Rhode Skin by nearly 5\u00d7 \u2014 suggesting Glossier is capturing TikTok demand organically from community loyalty rather than paid influencer investment, and that its paid budget skews more heavily toward Meta and Google relative to newer DTC competitors.",
+          "channel_mix_estimate": {
+            "meta": "null (qualitative: estimated primary paid channel given audience Instagram over-index)",
+            "tiktok": "null (qualitative: light paid TikTok; strong organic engagement but low sponsored-post volume vs. peers)",
+            "ctv": "null",
+            "google": "null (qualitative: active; Amazon index of 331\u00d7 suggests Google Shopping / intent-capture spend)"
+          },
+          "source_note": "Measure Protocol US behavioral panel analysis comparing Glossier vs. Rhode (published June 2026); Modash sponsored-post volume data showing Glossier at 3,800 TikTok posts vs. Rhode at 18,800; TheHubContent fastest-growing DTC brands (February 2026) showing 1.1M organic, 21K paid visits. No public paid media disclosures; estimates are qualitative inferences from audience behavior and influencer volume data."
+        },
+        {
+          "brand": "DTC Sector Benchmark (Cross-Brand, $231M Tracked Spend)",
+          "notable_shift": "Common Thread Co's Q1 2026 benchmark of $231M in tracked DTC spend shows Meta commanding 61.4% of paid social dollars ($135.6M), Google at 33.3% ($76.9M), and TikTok at just 2.3% ($5.3M) \u2014 while Triple Whale's full-year 2025 data across 30,000+ brands puts Meta even higher at 68.31%, with Q1 2025 peaking at 72%, confirming Meta's share actually grew in 2025 even as TikTok Shop GMV surged 108% YoY to $15.82B.",
+          "channel_mix_estimate": {
+            "meta": "61\u201368% (Q1 2026 CTC benchmark: 61.4%; Triple Whale 2025 full-year: 68.31%)",
+            "tiktok": "2\u20135% (Q1 2026 CTC benchmark: 2.3%; Triple Whale median: 2\u20135%)",
+            "ctv": "null (CTV not broken out in DTC paid social benchmarks; tracked separately via Amazon DSP/Trade Desk)",
+            "google": "25\u201333% (Q1 2026 CTC benchmark: 33.3%; Triple Whale median: 25\u201333%)"
+          },
+          "source_note": "Common Thread Co Q1 2026 Channel Mix Benchmark ($231M tracked spend, published via Eightx analysis, June 2026); Triple Whale 2025 Ecommerce Benchmarks (30,000+ brands, $2.9B tracked spend); eMarketer TikTok US ad revenue and Shop GMV data ($11.8B ad revenue, $15.82B Shop GMV, 2025); all cited in Eightx DTC channel mix benchmark report (published June 23, 2026)."
+        }
+      ],
+      "headline_takeaway": "The single most important structural signal this week is that Meta's dominance in DTC paid media is not eroding \u2014 it is entrenching, with Q1 2026 benchmark data showing 61\u201368% share of DTC ad dollars even as Meta CPMs rose 19% YoY and blended ROAS fell to a median of 2.04. The bifurcation playing out is not Meta vs. TikTok in paid budgets, but paid TikTok Ads (still tiny at 2\u20133% of DTC spend) vs. TikTok Shop as a commerce channel (GMV up 108% YoY to $15.82B), with brands like Rhode Skin operating TikTok almost entirely through organic influencer volume rather than media dollars. The most sophisticated operators \u2014 AG1 expanding into linear TV and CTV, Hims & Hers restructuring its GLP-1 ad creative mid-flight, and Glossier relying on community over paid \u2014 are all signaling the same underlying thesis: when Meta CPM inflation compresses direct-response margins, the next lever is either owned audience (influencer/podcast/community) or upper-funnel reach (CTV/TV), not incremental TikTok paid budget."
+    }
+  ]
+}
