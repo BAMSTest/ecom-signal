@@ -60,6 +60,67 @@
         }
       ],
       "headline_takeaway": "The single most important structural signal this week is that Meta's dominance in DTC paid media is not eroding \u2014 it is entrenching, with Q1 2026 benchmark data showing 61\u201368% share of DTC ad dollars even as Meta CPMs rose 19% YoY and blended ROAS fell to a median of 2.04. The bifurcation playing out is not Meta vs. TikTok in paid budgets, but paid TikTok Ads (still tiny at 2\u20133% of DTC spend) vs. TikTok Shop as a commerce channel (GMV up 108% YoY to $15.82B), with brands like Rhode Skin operating TikTok almost entirely through organic influencer volume rather than media dollars. The most sophisticated operators \u2014 AG1 expanding into linear TV and CTV, Hims & Hers restructuring its GLP-1 ad creative mid-flight, and Glossier relying on community over paid \u2014 are all signaling the same underlying thesis: when Meta CPM inflation compresses direct-response margins, the next lever is either owned audience (influencer/podcast/community) or upper-funnel reach (CTV/TV), not incremental TikTok paid budget."
+    },
+    {
+      "week_of": "2026-07-14",
+      "brands_tracked": [
+        {
+          "brand": "Gymshark",
+          "notable_shift": "Gymshark has deliberately migrated marketing spend away from paid advertising budgets into owned physical infrastructure (flagship stores, the Miami Lifting Club gym), compressing pre-tax profit to \u00a37M on \u00a3646M revenue, with paid social confined to Meta/TikTok retargeting and Google Search for high-intent keywords rather than broad acquisition.",
+          "channel_mix_estimate": {
+            "meta": "minority retargeting-only allocation; no published acquisition-spend pct",
+            "tiktok": "minority retargeting-only allocation; no published acquisition-spend pct",
+            "ctv": null,
+            "google": "minority branded/high-intent search only; no published pct"
+          },
+          "source_note": "Business Model Analyst deep-dive (updated July 2026) citing Gymshark FY2025 accounts (year ended 31 July 2025); IIDE.co 2026 channel breakdown; GoMarble Meta Ad Library analysis (Feb 2026, 1,095 active Meta creatives tracked). No channel-level spend percentages are publicly disclosed."
+        },
+        {
+          "brand": "Hims & Hers Health",
+          "notable_shift": "Hims & Hers dramatically broadened its channel mix beyond performance digital in 2025, running a high-profile Super Bowl linear TV campaign and advertising across 250+ media properties including broadcast TV (MediaRadar records placements on WTVJ through April 2026), even as total disclosed marketing spend remained under $100M against $2.35B in 2025 revenue.",
+          "channel_mix_estimate": {
+            "meta": "null \u2014 no public split disclosed; social (Instagram, TikTok, Facebook) confirmed as core targeting layer for millennials/Gen Z",
+            "tiktok": "null \u2014 confirmed active channel; no spend pct",
+            "ctv": "null \u2014 broadcast TV confirmed (Super Bowl 2025, ESPN2 Oct 2025, WTVJ Apr 2026); CTV/streaming not separately broken out",
+            "google": "null \u2014 no public pct"
+          },
+          "source_note": "Hims & Hers SEC 8-K filings (Q1\u2013Q3 2025); MediaRadar advertising profile (accessed July 2026, records placements on ESPN2 Oct 2025 and WTVJ Apr 2026); Pestel-analysis.com citing 2025 Super Bowl campaign. Precise channel-level split not publicly disclosed."
+        },
+        {
+          "brand": "Poppi (now PepsiCo)",
+          "notable_shift": "Acquired by PepsiCo for ~$1.95B in May 2025, Poppi has since expanded from a TikTok-native acquisition model into linear TV (2026 Super Bowl with Charli XCX, NFL game slots), with founder Allison Ellsworth explicitly stating TikTok alone cannot build a company at scale and that TV now targets older, higher-spending demographics \u2014 a meaningful channel mix broadening post-acquisition.",
+          "channel_mix_estimate": {
+            "meta": "null \u2014 Instagram confirmed active; no paid split disclosed post-acquisition",
+            "tiktok": "dominant organic + paid social channel historically; co-founder previously cited ~4:1 TikTok-to-Meta ratio pre-acquisition, but post-PepsiCo mix is shifting",
+            "ctv": "null \u2014 linear TV confirmed (Super Bowl 2026, NFL); streaming/CTV not separately disclosed",
+            "google": "null \u2014 Amazon and programmatic confirmed as secondary channels; no Google-specific pct"
+          },
+          "source_note": "Fortune interview with Allison Ellsworth (April 13, 2026); Sky Society / Soar With Us brand analyses (2026); Modern Retail DTC Summit commentary on Meta-to-TikTok shift; PepsiCo acquisition confirmed May 2025 per multiple sources."
+        },
+        {
+          "brand": "HelloFresh",
+          "notable_shift": "HelloFresh executed a \u20ac200M+ reduction in marketing spend in full-year 2025 as part of its \u20ac300M efficiency reset program, with the cuts enabling its highest-ever meal-kit Adjusted AEBITDA margin of 13.5%; Q1 2026 saw marketing costs rise again, contributing to a \u20ac16M YoY AEBITDA decline, signaling a cautious re-investment phase.",
+          "channel_mix_estimate": {
+            "meta": "null \u2014 no channel-level split publicly disclosed",
+            "tiktok": "null \u2014 no channel-level split publicly disclosed",
+            "ctv": "null \u2014 MediaRadar records YouTube and ESPN2 placements through Oct 2025; CTV not separately broken out",
+            "google": "null \u2014 YouTube programmatic placements confirmed (MediaRadar); no spend pct"
+          },
+          "source_note": "HelloFresh Full Year 2025 earnings call (Yahoo Finance / Quartr, March 2026) citing \u20ac200M+ marketing reduction; Q1 2026 earnings release (May 16, 2026) citing higher marketing costs vs. Q1 2025; MediaRadar ad profile records last YouTube placements Oct 1 2025 and ESPN2 Oct 13 2025. Channel-level split not disclosed in public filings."
+        },
+        {
+          "brand": "DTC Sector Aggregate (Common Thread Collective benchmark)",
+          "notable_shift": "Common Thread Collective's Q1 2026 benchmark across 299 DTC brands and $231M in tracked spend shows Meta commanding 61.4% of all DTC ad dollars (down from 68\u201372% in 2025), Google at 33.3%, and TikTok at just 2.3% ($5.3M of $231M) \u2014 Meta's share dipped modestly from its 2025 peak while TikTok remains structurally underweight relative to its audience share.",
+          "channel_mix_estimate": {
+            "meta": "61.4%",
+            "tiktok": "2.3%",
+            "ctv": "nascent \u2014 ~8% of brands spending $50K+/month now running CTV; not broken out as a pct of total tracked spend",
+            "google": "33.3%"
+          },
+          "source_note": "Common Thread Collective Q1 2026 Channel Mix Benchmark (299 brands, $231M actual spend) as cited by Eightx.co (published June 2026) and Threadpoint Agency (June 2026); Triple Whale 2025 full-year benchmark (30,000+ brands, $2.9B tracked spend) via Eightx.co; COREPPC 2026 Ecommerce Ad Spend Benchmarks for CTV adoption figure."
+        }
+      ],
+      "headline_takeaway": "The week's data confirms a structurally bifurcated DTC ad market: Meta retains its dominant ~61% wallet share among scaled brands (per CTC's live Q1 2026 benchmark), but the growth narrative has shifted \u2014 Gymshark is converting paid budget into owned physical assets, HelloFresh slashed then cautiously re-invested its marketing budget for margin recovery, and Poppi is using a PepsiCo balance sheet to extend from a TikTok-native model into linear and streaming TV. TikTok's paid allocation remains stubbornly low at ~2.3% of aggregate DTC spend despite its outsized cultural pull, a gap explained partly by declining CVR (Triple Whale data: -6.2% YoY in 2025) and attribution opacity, while CTV is entering the mix for the most sophisticated spenders but has not yet registered as a measurable share of aggregate DTC budgets. The clearest signal this week is that channel diversification is a scale-dependent luxury: brands large enough to absorb mixed-attribution channels (Hims & Hers on broadcast TV, Poppi on the Super Bowl) are actively de-risking Meta concentration, while mid-market DTC brands continue to funnel the overwhelming majority of spend into Meta and Google."
     }
   ]
 }
